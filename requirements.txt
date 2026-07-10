@@ -1,2 +1,5 @@
-streamlit
-pandas
+streamlit>=1.40
+openai>=1.50
+pillow>=10.0
+pandas>=2.0
+python-dotenv>=1.0
